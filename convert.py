@@ -94,7 +94,7 @@ def imiter(file, st=None, ed=None):
              # 最后一帧：从 st 截到末尾
             print(f'最后一帧: {frame_idx}')
             last_frame = img[st:]
-            cv2.imwrite("last_frame.jpg", last_frame)  # 保存最后一帧
+#            cv2.imwrite("last_frame.jpg", last_frame)  # 保存最后一帧
             yield last_frame
             # yield img[st:]
         else:
